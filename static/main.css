@@ -1,0 +1,101 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.header{
+  font-size: 3em;
+  display: flex;
+  justify-content: center;
+  background-color: green;
+  color: white;
+  padding: 10px;
+}
+
+.hero{
+  display: flex;
+  justify-content: center;
+
+  text-align: center;
+  flex-direction: column;
+  align-items: center;
+}
+.paragraph{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding-top: 20vh;
+  width: 75%;;
+  gap: 20px;
+  font-size: 1em;
+}
+
+.home-btn{
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  border: 1px solid green;
+  border-radius: 5px;
+  background-color: green;
+  color: white;
+  box-shadow: lightgreen 3px 4px 5px;
+  font-size: 2em;
+}
+
+.main-input{
+  border: 1px solid green ;
+  border-radius: 2px;
+  width: 250px;
+  display: flex;
+  align-items: center;
+  
+  justify-content: center;
+  flex-direction: column;
+  font-size: 1em;
+  padding: 10px;
+  margin: 20px;
+}
+
+.main-btn{
+  padding: 10px;
+  border: 1px solid green;
+  border-radius: 5px;
+  background-color: green;
+  color: white;
+  box-shadow: lightgreen 3px 4px 5px;
+  font-size: 2em;
+  gap: 20px;
+}
+
+.paragraph table{
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 1em;
+}
+
+.paragraph th, td{
+  border: 1px solid green;
+  padding: 10px;
+}
+
+.flash-messages { 
+  list-style-type: none; 
+  padding: 0; 
+}
+.flash { 
+  padding: 10px; 
+  margin: 10px 0; 
+  border-radius: 4px; 
+}
+.success { 
+  background-color: #d4edda; 
+  color: #155724; 
+  border: 1px solid #c3e6cb; 
+}
+.error { 
+  background-color: #f8d7da; 
+  color: #721c24;
+  border: 1px solid #f5c6cb; 
+}

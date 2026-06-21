@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employees Salary Manager</title>
+  <link rel="stylesheet" href="{{url_for('static', filename='main.css')}}">
+</head>
+<body>
+  <div class="container-body">
+    <div class="header">
+      <h1>Employee Salary Manager</h1>
+    </div>
+    <div class="hero">
+      <div class="paragraph">
+        <table>
+          <thead>
+            <tr>
+              <!-- <th>ID</th> -->
+              <th>Name</th>
+              <th>Role</th>
+              <th>Salary</th>
+              <!-- <th>Start Date</th> -->
+            </tr>
+          </thead>
+          <tbody>
+            {%for row in rows%}
+            <tr>
+              
+              <td>{{row[0]}}</td>
+              <td>{{row[1]}}</td>
+              <td>{{row[2]}}</td>
+              <!-- <td>{{row[3]}}</td> -->
+              <!-- <td>{{row[4]}}</td> -->
+            
+            </tr>
+            {%endfor%}
+          </tbody>
+        </table>
+
+        <!-- <form action="/employee_get" method="POST">
+          <input type="text" class="main-input" placeholder="Employee Name" name="employee_name">
+          <input type="text" class="main-input" placeholder="Employee Role" name="role">
+          <input type="number" class="main-input" placeholder="Employee Salary" name="salary">
+          <input type="text" class="main-input" placeholder="Start Date" name="join_date">
+          <button class="main-btn">Insert</button>
+        </form> -->
+       <form action="/to_home">
+          <button class="main-btn" type="submit">Back</button>
+        </form>
+      </div>
+      
+    </div>
+  </div>
+</body>
+</html>

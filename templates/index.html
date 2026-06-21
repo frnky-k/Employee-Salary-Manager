@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employees Salary Manager</title>
+  <link rel="stylesheet" href="{{url_for('static', filename='main.css')}}">
+</head>
+<body>
+  <div class="container-body">
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        <ul class="flash-messages">
+        {% for category, message in messages %}
+          <li class="flash {{ category }}">{{ message }}</li>
+        {% endfor %}
+        </ul>
+      {% endif %}
+    {% endwith %}
+
+    <div class="header">
+      <h1>Employee Salary Manager</h1>
+    </div>
+    <div class="hero">
+      <div class="paragraph">
+        <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam corporis dignissimos, eius quo earum perspiciatis, perferendis sint eligendi neque iste consectetur recusandae amet ipsum, modi quis laudantium autem illo quae! Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam magni vel voluptates. Officia sunt ipsam ullam perferendis mollitia omnis, a consequuntur cupiditate est expedita incidunt minus eius ratione quasi totam? Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vel itaque aut eaque mollitia accusantium excepturi repudiandae veritatis modi quia vero, cumque nostrum magni nam reprehenderit, culpa quisquam. Itaque, voluptatem debitis.</h3>
+
+      <form action="/to_regist" method="POST">
+        <button class="home-btn">Get Started</button>
+      </form>
+
+      <form action="/to_login" method="POST">
+        <a class="home-link" href="/to_login">Already have an account</a>
+      </form>
+      </div>
+      
+    </div>
+  </div>
+</body>
+</html>
